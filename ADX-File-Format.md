@@ -61,7 +61,8 @@ All values are little-endian
             +0x0004     float: Gain (0.0 to 1.0)
     +0xXXXX     4byte: Program number (missing for some plugins)
     +0xXXXX     VST data. Format varies between plugins. Some have no data at all.
-                Some plugins start with a 4byte indicating the length of the remaining data, but this isn't standard.
+                Some plugins start with a 4byte indicating the length of the
+                remaining data, but this isn't standard.
     +0xXXXX     Parameter table. 1 byte per parameter.
         +0x0000     byte: Assigned MIDI controller. 0xFF for no controller.
 
