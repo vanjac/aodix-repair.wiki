@@ -6,4 +6,4 @@ Aodix provides a very minimal set of features and expects you to build your own 
 ### MIDI utilities
 
 - [Piz MIDI Stuck Note Killer](https://web.archive.org/web/20170129020730/http://thepiz.org/plugins/?p=pizmidi): Stops each note being held when song playback stops. This avoids issues from plugins that don't respond correctly to the all-notes-off signal. You might find some of the other MIDI utilities in this collection useful.
-- [ReaControlMIDI](https://www.reaper.fm/reaplugs/#): Transpose notes, automate MIDI controllers, etc.
+- [ReaControlMIDI](https://www.reaper.fm/reaplugs/#): Transpose notes, automate MIDI controllers, etc. Only version 2.1 works correctly.
